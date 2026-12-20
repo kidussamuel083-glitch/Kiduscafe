@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Sunrise Café – Fresh Coffee &amp; Breakfast</title>
+<meta name="claude:search" content="Demo one-page website for a small local café called Sunrise Café. Shows menu, opening hours, location and a WhatsApp order button. Warm, mobile-friendly design, like a template for a local business website.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>
+:root{--bg:#fffaf3;--card:#ffffff;--text:#2b1d14;--muted:#6f5b4d;--accent:#c4501b;--accent-t:#ffffff;--line:#eadfd2;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#1c1410;--card:#2a1f19;--text:#f6ece2;--muted:#c2ab99;--accent:#f08a4b;--accent-t:#1c1410;--line:#3d2e25;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#1c1410;--card:#2a1f19;--text:#f6ece2;--muted:#c2ab99;--accent:#f08a4b;--accent-t:#1c1410;--line:#3d2e25;color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font-family:Georgia,"Times New Roman",serif;line-height:1.6}
+h1,h2,h3,.btn,nav{font-family:system-ui,-apple-system,"Segoe UI",sans-serif}
+.wrap{max-width:720px;margin:0 auto;padding:0 20px}
+nav{display:flex;justify-content:space-between;align-items:center;padding:16px 0;font-weight:700}
+nav a{color:var(--text);text-decoration:none;margin-left:16px;font-weight:500;font-size:.95rem}
+.hero{text-align:center;padding:56px 0 48px}
+.hero h1{font-size:2.4rem;line-height:1.15;margin:0 0 12px}
+.hero p{color:var(--muted);font-size:1.1rem;margin:0 auto 24px;max-width:480px}
+.btn{display:inline-block;background:var(--accent);color:var(--accent-t);padding:13px 24px;border-radius:999px;text-decoration:none;font-weight:700;margin:4px}
+.btn.alt{background:transparent;color:var(--text);border:2px solid var(--line)}
+section{padding:36px 0;border-top:1px solid var(--line)}
+h2{font-size:1.5rem;margin:0 0 16px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px}
+.card h3{margin:0 0 4px;font-size:1.05rem}
+.card p{margin:0;color:var(--muted);font-size:.95rem}
+.price{color:var(--accent);font-weight:700;font-family:system-ui,sans-serif}
+.hours{width:100%;border-collapse:collapse;font-family:system-ui,sans-serif}
+.hours td{padding:8px 0;border-bottom:1px solid var(--line)}
+.hours td:last-child{text-align:right;color:var(--muted)}
+footer{text-align:center;color:var(--muted);padding:32px 0 80px;font-size:.9rem}
+.float{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));background:#25d366;color:#fff;padding:13px 20px;border-radius:999px;text-decoration:none;font:700 .95rem system-ui,sans-serif;box-shadow:0 4px 14px rgba(0,0,0,.25)}
+</style>
+</head>
+<body>
+<div class="wrap">
+<nav><span>☀️ Sunrise Café</span><span><a href="#menu">Menu</a><a href="#visit">Visit</a></span></nav>
+
+<header class="hero">
+<h1>Fresh coffee &amp; warm breakfast, every morning</h1>
+<p>A small neighborhood café serving freshly roasted coffee, homemade pastries and good company.</p>
+<a class="btn" href="https://wa.me/251905053270?text=Hello%2C%20I%27d%20like%20to%20order" target="_blank" rel="noopener">Order on WhatsApp</a>
+<a class="btn alt" href="#menu">See the menu</a>
+</header>
+
+<section id="menu">
+<h2>Our menu</h2>
+<div class="grid">
+<div class="card"><h3>Macchiato</h3><p>Rich espresso with a touch of milk foam.</p><span class="price">40 Birr</span></div>
+<div class="card"><h3>Cappuccino</h3><p>Creamy, balanced and made fresh.</p><span class="price">60 Birr</span></div>
+<div class="card"><h3>Chechebsa</h3><p>Traditional breakfast with spiced butter.</p><span class="price">120 Birr</span></div>
+<div class="card"><h3>Fresh juice</h3><p>Avocado, mango or papaya blends.</p><span class="price">80 Birr</span></div>
+<div class="card"><h3>Croissant</h3><p>Baked every morning in our kitchen.</p><span class="price">50 Birr</span></div>
+<div class="card"><h3>Club sandwich</h3><p>Chicken, egg, veggies and fries.</p><span class="price">180 Birr</span></div>
+</div>
+</section>
+
+<section id="visit">
+<h2>Visit us</h2>
+<table class="hours">
+<tr><td>Monday – Friday</td><td>6:30 AM – 9:00 PM</td></tr>
+<tr><td>Saturday</td><td>7:00 AM – 10:00 PM</td></tr>
+<tr><td>Sunday</td><td>8:00 AM – 8:00 PM</td></tr>
+</table>
+<p>📍 Main Street, next to the central market<br>📞 WhatsApp &amp; phone: 0905 053 270</p>
+<a class="btn" href="https://maps.google.com/?q=cafe" target="_blank" rel="noopener">Open in Google Maps</a>
+<a class="btn alt" href="tel:+251905053270">Call us</a>
+</section>
+
+<footer>© 2026 Sunrise Café · Website by Kidus Samuel</footer>
+</div>
+<a class="float" href="https://wa.me/251905053270" target="_blank" rel="noopener">💬 WhatsApp</a>
+</body>
+</html>
